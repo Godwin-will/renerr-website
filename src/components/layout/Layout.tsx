@@ -8,7 +8,7 @@ import { usePageMeta } from '../../utils/usePageMeta';
 const pageMeta: Record<string, { title: string; description: string }> = {
   '/': { title: 'Renerr Energies | Reliable Energy Access', description: 'Renerr Energies is developing practical residential and community-based solar solutions to make reliable and affordable electricity more accessible across Africa.' },
   '/solutions': { title: 'Solutions | Renerr Energies', description: 'Learn about Renerr’s residential and community-based solar energy approaches.' },
-  '/energy-projects': { title: 'Energy Projects | Renerr Energies', description: 'Explore assessed energy access projects and express interest in published opportunities.' },
+  '/energy-projects': { title: 'Explore Energy Projects | Renerr Energies', description: 'Discover emerging solar energy and productive-use infrastructure concepts across Nigeria in industrial energy, fisheries cold storage and agro-processing.' },
   '/professionals': { title: 'Find a Solar Professional | Renerr Energies', description: 'Find verified solar energy professionals and request services.' },
   '/join-as-professional': { title: 'Join the Solar Professionals Directory | Renerr Energies', description: 'Apply to join Renerr’s solar professionals directory.' },
   '/admin': { title: 'Marketplace Administration | Renerr Energies', description: 'Manage Renerr marketplace listings and enquiries.' },
