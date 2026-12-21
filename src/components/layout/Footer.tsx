@@ -93,6 +93,7 @@ export const Footer: React.FC = () => {
               <li><Link to="/solutions" className="hover:text-white transition-colors">Solutions</Link></li>
               <li><Link to="/professionals" className="hover:text-white transition-colors">Find a Solar Professional</Link></li>
               <li><Link to="/energy-projects" className="hover:text-white transition-colors">Explore Energy Projects</Link></li>
+              <li><Link to="/energy-brief" className="hover:text-white transition-colors">The Renerr Energy Brief</Link></li>
               <li><Link to="/partner" className="hover:text-white transition-colors">Partner With Us</Link></li>
               <li>
                 <Link to="/contact" className="hover:text-white transition-colors">Contact</Link>

@@ -6,6 +6,7 @@ import { ScrollToTop } from '../common/ScrollToTop';
 import { usePageMeta } from '../../utils/usePageMeta';
 
 const pageMeta: Record<string, { title: string; description: string }> = {
+  '/energy-brief': { title: 'The Renerr Energy Brief | Renerr Energies', description: "A weekly newsletter covering the policies, technologies, markets, investments and developments shaping Africa's energy future." },
   '/': { title: 'Renerr Energies | Reliable Energy Access', description: 'Renerr Energies is developing practical residential and community-based solar solutions to make reliable and affordable electricity more accessible across Africa.' },
   '/solutions': { title: 'Solutions | Renerr Energies', description: 'Learn about Renerr’s residential and community-based solar energy approaches.' },
   '/energy-projects': { title: 'Explore Energy Projects | Renerr Energies', description: 'Discover emerging solar energy and productive-use infrastructure concepts across Nigeria in industrial energy, fisheries cold storage and agro-processing.' },
