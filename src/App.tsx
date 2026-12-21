@@ -10,6 +10,7 @@ import { AdminPage } from './pages/AdminPage';
 import { SolutionsPage } from './pages/SolutionsPage';
 import { CareersPage } from './pages/CareersPage';
 import { EnergyCalculatorPage } from './pages/EnergyCalculatorPage';
+import { EnergyBriefPage } from './pages/EnergyBriefPage';
 import { PartnerPage } from './pages/PartnerPage';
 import { ContactPage } from './pages/ContactPage';
 import { PrivacyPage } from './pages/PrivacyPage';
@@ -31,6 +32,7 @@ export const App: React.FC = () => {
           <Route path="join-as-professional" element={<Navigate to="/professionals#interest-form" replace />} />
           <Route path="admin" element={<AdminPage />} />
           <Route path="energy-requirement-calculator" element={<EnergyCalculatorPage />} />
+          <Route path="energy-brief" element={<EnergyBriefPage />} />
           <Route path="careers" element={<CareersPage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="how-it-works" element={<HowItWorksPage />} />

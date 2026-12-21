@@ -28,6 +28,7 @@ export const Navbar: React.FC = () => {
     { name: 'Solutions', path: '/solutions' },
     { name: 'Find a Solar Professional', path: '/professionals' },
     { name: 'Explore Energy Projects', path: '/energy-projects' },
+    { name: 'Energy Brief', path: '/energy-brief' },
     { name: 'Partner With Us', path: '/partner' },
     { name: 'Contact', path: '/contact' },
   ];
