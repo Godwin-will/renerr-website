@@ -29,6 +29,7 @@ export const Navbar: React.FC = () => {
     { name: 'Find a Solar Professional', path: '/professionals' },
     { name: 'Explore Energy Projects', path: '/energy-projects' },
     { name: 'Energy Brief', path: '/energy-brief' },
+    { name: 'Careers', path: '/careers' },
     { name: 'Partner With Us', path: '/partner' },
     { name: 'Contact', path: '/contact' },
   ];
@@ -43,7 +44,7 @@ export const Navbar: React.FC = () => {
             : 'bg-brand-cream py-4'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
             {/* Logo */}
             <Logo variant="dark" size="md" />
@@ -56,7 +57,7 @@ export const Navbar: React.FC = () => {
                   to={link.path}
                   end={link.path === '/'}
                   className={({ isActive }) =>
-                    `px-3 py-2 rounded-lg text-sm font-medium transition-colors duration-200 whitespace-nowrap ${
+                    `px-2 py-2 rounded-lg text-sm font-medium transition-colors duration-200 whitespace-nowrap ${
                       isActive
                         ? 'text-brand-primary font-bold bg-brand-light/80'
                         : 'text-brand-charcoal hover:text-brand-primary hover:bg-brand-light/50'
@@ -69,7 +70,7 @@ export const Navbar: React.FC = () => {
             </nav>
 
             {/* Desktop Actions: Prominent Green "Explore RENERR" Button */}
-            <div className="hidden xl:flex items-center gap-3">
+            <div className="hidden 2xl:flex items-center gap-3">
               <Link
               to="/energy-projects"
                 className="px-5 py-2.5 text-sm font-bold text-brand-dark bg-brand-accent hover:bg-[#a6dc70] rounded-xl shadow-sm transition-all duration-200 hover:shadow-md hover:scale-[1.02] flex items-center gap-2 whitespace-nowrap"
